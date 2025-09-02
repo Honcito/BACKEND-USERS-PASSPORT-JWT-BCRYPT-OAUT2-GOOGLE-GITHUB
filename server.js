@@ -1,5 +1,7 @@
 import express from 'express'
 import dotenv from 'dotenv'
+// Cargar las variables de entorno
+dotenv.config();
 import cors from 'cors'
 import helmet from 'helmet'
 import morgan from 'morgan'
@@ -7,9 +9,13 @@ import connectDB from './config/db.js';
 import userRoutes from './routes/userRoutes.js'
 import authRoutes from './routes/auth.js'
 import passport from 'passport'
+import './config/passport-jwt.js'
+import './config/passport-google.js'
+import './config/passport-github.js'
 
-// Cargar las variables de entorno
-dotenv.config();
+
+
+console.log("GitHub Client ID:", process.env.GITHUB_CLIENT_ID);
 
 const app = express();
 const PORT = process.env.PORT || 4000;

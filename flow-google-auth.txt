@@ -1,0 +1,28 @@
+El Flujo de Autenticación de Google 🌐
+El registro con Google funciona así:
+
+Tu aplicación le pide a Google que te autentique.
+
+Google te redirige a una página web de inicio de sesión de Google.
+
+El usuario inicia sesión en Google y da su consentimiento para compartir su información.
+
+Google redirige al usuario de vuelta a una URL de callback en tu backend, enviando un código de autorización.
+
+Tu backend intercambia ese código por la información del perfil del usuario y genera un token JWT.
+
+Tu backend redirige al usuario a tu frontend, incluyendo el token JWT.
+
+Cómo Probarlo sin un Frontend 💻
+Para probar esto, necesitas un navegador para simular las redirecciones.
+
+Abre tu navegador y ve a la URL de inicio de autenticación de Google de tu backend:
+
+http://localhost:4000/auth/google
+Tu backend te redirigirá a la página de inicio de sesión de Google.
+
+Una vez que inicies sesión y des tu consentimiento, Google te redirigirá a tu URL de callback (http://localhost:4000/auth/google/callback).
+
+Si todo funciona bien, tu backend generará un token JWT y te redirigirá a la URL de tu frontend con el token en la barra de direcciones.
+
+Copia ese token de la URL. Ahora puedes usarlo en Postman para probar tus rutas protegidas.

@@ -4,15 +4,21 @@
 ├── README.md
 ├── config
 │   ├── db.js
+│   ├── passport-github.js
+│   ├── passport-google.js
 │   └── passport-jwt.js
 ├── controllers
 │   └── userController.js
 ├── estructura.txt
 ├── flow-git.txt
+├── flow-github-auth.txt
+├── flow-google-auth.txt
 ├── flow.txt
 ├── generar-arbol.js
 ├── generate-secret-key.js
 ├── middlewares
+│   ├── authMiddleware.js
+│   └── validationMiddleware.js
 ├── models
 │   └── User.js
 ├── package-lock.json
